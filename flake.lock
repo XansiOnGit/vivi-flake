@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1793876309,
-        "narHash": "sha256-Wojg9lIH/hDH91iDVH2/EPw8oDSpxjxhXONbU1yf4Zg=",
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f9a75f41be3a74eab55d3a7679d34ad6cc0da977",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
         "type": "github"
       },
       "original": {
@@ -25,11 +25,11 @@
     "vivi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795290837,
-        "narHash": "sha256-t1ZeAi+yYP5qJSzN6UgNWXs/JuMKn8FPNkThs7G2NVY=",
+        "lastModified": 1795515943,
+        "narHash": "sha256-YvSxyhWOLgYTz+YUWL/m+gaC/CqI8Mxi8e0aKbyMMwo=",
         "owner": "djxnzi",
         "repo": "vivi",
-        "rev": "f8abc2f6cc8f2a6c112ba438aa0b6cad55b96aec",
+        "rev": "9d6dcafa966bcca4c72d07f7a60eff30ba1c6ebd",
         "type": "github"
       },
       "original": {
