@@ -25,11 +25,11 @@
     "vivi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798143504,
-        "narHash": "sha256-8CREuWcgg+DVD/JSzyAVy4rRcCSGhs7i3dv/Uss1BRA=",
+        "lastModified": 1798391128,
+        "narHash": "sha256-sa7u/qXR9JETI33Gaut09h6YcwT0Y+pMJlIbjloubMc=",
         "owner": "djxnzi",
         "repo": "vivi",
-        "rev": "9fbf91fb31fc3dc3bb757f3b0d1cb36a0c01b9fb",
+        "rev": "7a0a5f1980549b786e0876955b6ecd471d7927fc",
         "type": "github"
       },
       "original": {
